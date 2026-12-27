@@ -38,7 +38,6 @@ AAAA https://github.com/pony-town-nominations TYTYTY!!!
      
 onemorewish is pony town's PRINCEZAM‼️
 
-<details><summary>$\color{#FEA4C4}{\text{nya!(..◜ᴗ◝..)}}$</summary><a  xylabubu 
 <div align="center">
 ♡ ───────────── ♡
 <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=ktrplq65be57za4fy0vrglnsk">
@@ -51,4 +50,3 @@ onemorewish is pony town's PRINCEZAM‼️
      src="https://github.com/user-attachments/assets/262d9795-dfe8-4f52-9229-e637eda01c3e"
 width="40%">
 
-<details><summary>$\color{#FEA4C4}{\text{nya!(..◜ᴗ◝..)}}$</summary><a 
