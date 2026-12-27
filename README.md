@@ -22,6 +22,8 @@ width="40%">
 
 <br clear="both">
 
+<details> <summary> dont die oomfs im sowwy  ! </summary> @sharpxness @solfies @wemmbite @wifiesitsallyours @neiify @dttore @branzie @mewahikki @virtualcemetery @manepearr @lavenderwhispers @CinnamonSwirlHaze @wakingupe @sorrowzxx @dqno @cozywarmth @jellykatss @moonchanter @yuvskki @piercingveil </details></div> 
+
 <div align="center">
      THANK YOU https://github.com/pt-ship-nominations FOR INCLUDING ME!!!
   
@@ -40,9 +42,7 @@ onemorewish is pony town's PRINCEZAM‼️
 
 <div align="center">
 ♡ ───────────── ♡
+     
 <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=ktrplq65be57za4fy0vrglnsk">
   <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=ktrplq65be57za4fy0vrglnsk" alt="Data Card for Spotify">
-
-
-<details> <summary> dont die oomfs im sowwy  ! </summary> @sharpxness @solfies @wemmbite @wifiesitsallyours @neiify @dttore @branzie @mewahikki @virtualcemetery @manepearr @lavenderwhispers @CinnamonSwirlHaze @wakingupe @sorrowzxx @dqno @cozywarmth @jellykatss @moonchanter @yuvskki @piercingveil </details></div>
-<div align="left">
+</a>
