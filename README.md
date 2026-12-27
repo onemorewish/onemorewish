@@ -42,12 +42,7 @@ onemorewish is pony town's PRINCEZAM‼️
 ♡ ───────────── ♡
 <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=ktrplq65be57za4fy0vrglnsk">
   <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=ktrplq65be57za4fy0vrglnsk" alt="Data Card for Spotify">
-</a>
-<img align="left"
-     src="https://github.com/user-attachments/assets/0ab33cff-b81e-438d-a7e3-ba8cbdf91fd9"
-     width="30%">
-<img align="right"
-     src="https://github.com/user-attachments/assets/262d9795-dfe8-4f52-9229-e637eda01c3e"
-width="40%">
 
-<details> <summary> DİE ! </summary>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</details></div>
+
+<details> <summary> dont die oomfs im sowwy  ! </summary> @sharpxness @solfies @wemmbite @wifiesitsallyours @neiify @dttore @branzie @mewahikki @virtualcemetery @manepearr @lavenderwhispers @CinnamonSwirlHaze @wakingupe @sorrowzxx @dqno @cozywarmth @jellykatss @moonchanter @yuvskki @piercingveil </details></div>
+<div align="left">
