@@ -50,3 +50,8 @@ onemorewish is pony town's PRINCEZAM‼️
      src="https://github.com/user-attachments/assets/262d9795-dfe8-4f52-9229-e637eda01c3e"
 width="40%">
 
+<details>
+     <summary> poo <summary>
+AAAAAAAAAAAAAAAAAAAAA
+ </details>
+     
