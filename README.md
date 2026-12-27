@@ -22,7 +22,7 @@ width="40%">
 
 <br clear="both">
 
-<details> <summary> dont die oomfs im sowwy  ! </summary> @larpishere @Gatita-here @sharpxness @solfies @wemmbite @wifiesitsallyours @neiify @dttore @branzie @mewahikki @virtualcemetery @manepearr @lavenderwhispers @CinnamonSwirlHaze @wakingupe @sorrowzxx @dqno @cozywarmth @jellykatss @moonchanter @yuvskki @piercingveil </details></div> 
+<details><summary>$\color{#834B75}{\text{HIHIHI OOMFS!!!}}$ </summary>$\color{#834B75}{\text{@larpishere @Gatita-here @sharpxness @solfies @wemmbite @wifiesitsallyours @neiify @dttore @branzie @mewahikki @virtualcemetery @manepearr @lavenderwhispers @CinnamonSwirlHaze @wakingupe @sorrowzxx @dqno @cozywarmth @jellykatss @moonchanter @yuvskki @piercingveil}}$ </details></div> 
 
 <div align="center">
      THANK YOU https://github.com/pt-ship-nominations FOR INCLUDING ME!!!
