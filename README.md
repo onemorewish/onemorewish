@@ -9,7 +9,7 @@ width="110%" alt="Banner">
 
 <br clear="both">
 
-<p align="center"><img src="https://github.com/user-attachments/assets/405caf7c-f0d1-45c0-9e99-ccbbf34db58d"width="500"></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/405caf7c-f0d1-45c0-9e99-ccbbf34db58d"width="600"></p>
 
 <img align="left"
      src="https://github.com/user-attachments/assets/988ab173-9af5-48b4-bba6-b928665f078c"
